@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <WebView
+        android:id="@+id/web"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ProgressBar
+        android:id="@+id/progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:layout_gravity="top"
+        android:max="100"
+        android:visibility="gone" />
+
+    <com.webtv.app.CursorView
+        android:id="@+id/cursor"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:focusable="false"
+        android:visibility="gone" />
+
+    <!-- Selector de temporadas y capítulos (celular: vertical · TV/tablet: horizontal) -->
+    <include layout="@layout/picker_content" />
+
+    <HorizontalScrollView
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="#EE101418"
+        android:padding="10dp"
+        android:scrollbars="none"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnEpisodes" style="@style/TbBtn" android:text="📺 Capítulos" />
+            <Button android:id="@+id/btnNext" style="@style/TbBtn" android:text="⏭ Siguiente" />
+            <Button android:id="@+id/btnCine" style="@style/TbBtn" android:text="🎬 Modo cine" />
+            <Button android:id="@+id/btnServer" style="@style/TbBtn" android:text="🔁 Servidor" />
+            <Button android:id="@+id/btnSubs" style="@style/TbBtn" android:text="💬 Subtítulos: NO" />
+            <Button android:id="@+id/btnSearch" style="@style/TbBtn" android:text="🔎 Buscar capítulo" />
+            <Button android:id="@+id/btnRandom" style="@style/TbBtn" android:text="🎲 Al azar" />
+            <Button android:id="@+id/btnBack" style="@style/TbBtn" android:text="◀ Atrás" />
+            <Button android:id="@+id/btnForward" style="@style/TbBtn" android:text="▶ Adelante" />
+            <Button android:id="@+id/btnLinks" style="@style/TbBtn" android:text="📋 Enlaces" />
+            <Button android:id="@+id/btnMode" style="@style/TbBtn" android:text="🎯 Modo: Salto" />
+            <Button android:id="@+id/btnAds" style="@style/TbBtn" android:text="🛡 Anuncios: ON" />
+            <Button android:id="@+id/btnSettings" style="@style/TbBtn" android:text="⚙ Ajustes" />
+            <Button android:id="@+id/btnReload" style="@style/TbBtn" android:text="⟳ Recargar" />
+            <Button android:id="@+id/btnZoomOut" style="@style/TbBtn" android:text="🔍− Texto" />
+            <Button android:id="@+id/btnZoomIn" style="@style/TbBtn" android:text="🔍+ Texto" />
+            <Button android:id="@+id/btnDesktop" style="@style/TbBtn" android:text="🖥 Escritorio: Sí" />
+            <Button android:id="@+id/btnFav" style="@style/TbBtn" android:text="☆ Añadir favorito" />
+            <Button android:id="@+id/btnPin" style="@style/TbBtn" android:text="📌 Fijar como inicio" />
+            <Button android:id="@+id/btnUrl" style="@style/TbBtn" android:text="⌨ Ir a otra web" />
+            <Button android:id="@+id/btnHome" style="@style/TbBtn" android:text="🏠 Mis páginas" />
+            <Button android:id="@+id/btnDiag" style="@style/TbBtn" android:text="🧪 Diagnóstico" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/menuFab"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:alpha="0.7"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:background="@drawable/fab_bg"
+        android:gravity="center"
+        android:text="☰"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/fabEps"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="70dp"
+        android:alpha="0.8"
+        android:background="@drawable/fab_bg"
+        android:gravity="center"
+        android:text="📺"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/hud"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="56dp"
+        android:background="@drawable/hud_bg"
+        android:focusable="false"
+        android:gravity="center"
+        android:paddingLeft="28dp"
+        android:paddingTop="14dp"
+        android:paddingRight="28dp"
+        android:paddingBottom="14dp"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:visibility="gone" />
+</FrameLayout>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:orientation="vertical"
+    android:paddingLeft="48dp"
+    android:paddingTop="32dp"
+    android:paddingRight="48dp"
+    android:paddingBottom="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📺  Los Simpson"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/urlInput"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:background="@drawable/edit_bg"
+            android:hint="Escribe o pega una dirección web"
+            android:imeOptions="actionGo"
+            android:inputType="textUri"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:singleLine="true"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#80868B"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnOpen"
+            style="@style/TbBtn"
+            android:layout_marginLeft="12dp"
+            android:minHeight="56dp"
+            android:text="Abrir ▶"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <CheckBox
+        android:id="@+id/autoOpen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/focus_bg"
+        android:text="Abrir automáticamente la última página al iniciar"
+        android:textColor="#BDC1C6"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="6dp"
+        android:text="★ Favoritos y 🕘 recientes"
+        android:textColor="#8AB4F8"
+        android:textSize="18sp" />
+
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:drawSelectorOnTop="false"
+        android:listSelector="@drawable/focus_bg" />
+
+    <TextView
+        android:id="@+id/emptyText"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Aún no hay páginas guardadas"
+        android:textColor="#80868B"
+        android:textSize="18sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Con el control: pulsa OK sobre el campo para escribir. Mantén OK sobre un elemento de la lista para quitarlo."
+        android:textColor="#80868B"
+        android:textSize="14sp" />
+</LinearLayout>

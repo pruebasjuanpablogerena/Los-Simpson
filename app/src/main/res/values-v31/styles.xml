@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.WebTV.Splash" parent="Theme.WebTV">
+        <item name="android:windowBackground">@color/splash_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/splash_bg</item>
+    </style>
+</resources>

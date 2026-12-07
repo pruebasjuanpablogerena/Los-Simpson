@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Elegido (temporada mostrada / último capítulo visto) -->
+    <item android:state_activated="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#CC1A73E8" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#26FFFFFF" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</selector>

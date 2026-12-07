@@ -1,0 +1,4 @@
+<resources>
+    <integer name="ep_columns">5</integer>
+    <integer name="season_columns">4</integer>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="cell_h">76dp</dimen>
+    <dimen name="cell_num">22sp</dimen>
+    <dimen name="cell_title">11sp</dimen>
+    <dimen name="season_h">44dp</dimen>
+    <dimen name="season_txt">18sp</dimen>
+</resources>
